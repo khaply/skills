@@ -33,3 +33,7 @@ Memory is good at *who you are* and *what you prefer*. It's weak at *how to reli
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+---
+
+Built by [Khaply](https://khaply.com) — part of our ongoing research, shared openly rather than kept in-house.
