@@ -5,6 +5,7 @@ Open [Agent Skills](https://agentskills.io) from [Khaply](https://khaply.com), s
 ## Skills
 
 - [`upskill`](./skills/upskill/) — turns hard-won lessons from a session (corrections, workarounds, methods found through trial and error) into a durable skill instead of letting them evaporate. Not limited to coding.
+- [`benchmark-before-finalize`](./skills/benchmark-before-finalize/) — before calling a new skill or prompt "lean enough," fetch real comparable examples and cite actual measurements instead of asserting from priors.
 
 ## License
 
